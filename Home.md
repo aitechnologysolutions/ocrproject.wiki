@@ -1,0 +1,21 @@
+# :sparkles: **Welcome to the ocrproject wiki!** :sparkles:
+
+### Making the code to work:-
+_as on 16-07-2020 this wiki will help you setting up things in Windows Environment and Anaconda 3 for Python_
+***
+1. Setting up the Environment. <br>
+> Install latest version of Tesseract as on this wiki version was **tesseract v5.0.0-alpha.20200328**  <br>
+> Install pillow   (pillow version  should be 7.0.0)  <br>
+`pip install pillow`  <br>
+> opencv-python  (version should be 4.3.0.3.6)   <br>
+`pls install opencv-python`  <br>
+> Install pytesseract <br>
+`pip install pytesseract`  <br> 
+> Update your Environment Variables <br>
+post Tesseract installation ensure that PATH environment variable is set to C:\Program Files\Tesseract-OCR" folder (this is your installation folder)
+<br>
+2. Test the Environment before jumping into the code
+> Open a Command prompt and type <br>
+> `tesseract --version` <br>
+> It should print the version information...
+> ** Above command should work only then pytesseract will work. **
